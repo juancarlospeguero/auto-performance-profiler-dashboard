@@ -6,9 +6,9 @@ A dashboard for automatic monitoring of Python web services.
 
 ---
 
-## My Role (SoftnetCorp, 2014-2018)
+## My Role
 
-As a Software Engineer at SoftnetCorp, I built and maintained this performance monitoring dashboard for 30+ enterprise clients, modernizing their legacy PHP/jQuery systems to modern Python web services.
+As a Software Engineer at Rootstack, I built and maintained this performance monitoring dashboard for 30+ enterprise clients, modernizing their legacy PHP/jQuery systems to modern Python web services.
 
 ---
 
@@ -34,7 +34,7 @@ As a Software Engineer at SoftnetCorp, I built and maintained this performance m
 
 ---
 
-## Key Achievements (SoftnetCorp)
+## Key Achievements
 
 - **50% reporting performance improvement** through bottleneck identification
 - **30+ enterprise clients** successfully migrated from legacy PHP/jQuery
